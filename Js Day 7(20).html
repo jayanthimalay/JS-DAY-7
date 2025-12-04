@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Day 7</title>
+</head>
+
+<body>
+    <h3>Task 1 - 20</h3>
+    <script>
+        let text = "javascript";
+        let upperText = text.toUpperCase();
+        console.log(upperText);
+        document.write(upperText, "<br>");
+
+        let word = "HELLO WORLD";
+        let lowercase = word.toLowerCase();
+        console.log(lowercase);
+        document.write(lowercase, "<br>");
+
+        let script = "JavaScript";
+        let word1 = script.slice(4);
+        console.log(word1);
+        document.write(word1, "<br>");
+
+        let text1 = "This is a bad Day";
+        let result = text1.replace("bad", "Good");
+        console.log(result);
+        document.write(result, "<br>");
+
+        let text3 = "I love Coding!";
+        console.log(text3.includes("Coding!"));
+        document.write(text3.includes("Coding!"), "<br>");
+
+        let text4 = "Hello World";
+        let position = text4.indexOf("World");
+        console.log(position);
+        document.write(position, "<br>");
+
+        let text5 = "Trim me";
+        let noSpaces = text5.split(" ").join("");
+        console.log(noSpaces);
+        document.write(noSpaces, "<br>");
+
+        let text6 = "Programming";
+        let count = text6.length;
+        console.log(count);
+        document.write(count, "<br>");
+
+        let str1 = "apple";
+        let words = str1.startsWith("a");
+        console.log(words);
+        document.write(words, "<br>")
+
+        let fruits = "banana, cherry, orange";
+        let arr = fruits.split(",");
+        console.log(arr);
+        document.write(arr, "<br>");
+
+        let words1 = "JS";
+        let repeat = words1.repeat(3);
+        console.log(repeat);
+        document.write(repeat, "<br>");
+
+        let strs = "Web";
+        let strs1 = "Development"
+        let output = strs + strs1;
+        console.log(output);
+        document.write(output, "<br>");
+
+        let user = "user123";
+        console.log(user.length >= 5);
+        document.write(user.length >= 5, "<br>");
+
+        let str2 = "Thankyou";
+        console.log(str2.startsWith("you", 5));
+        document.write(str2.startsWith("you", 5), "<br>");
+
+        let str3 = "Hello World";
+        console.log(str3.endsWith("Hello", 5));
+        document.write(str3.endsWith("Hello", 5), "<br>");
+
+        let str4 = "I Am DONE FOR TODAY"
+        console.log(str4.includes("DONE", 3));
+        document.write(str4.includes("DONE", 3), "<br>");
+
+        let name = "John Doe";
+        let initials = name.split(" ").map(n => n[0].toUpperCase() + ".").join("");
+        console.log(initials);
+        document.write(initials, "<br>");
+
+        let str5 = "banana";
+        let letter = "a";
+        let count3 = str5.split(letter).length - 1;
+        console.log(count3);
+
+        let word4 = "HAVE A GOOD EVENING";
+        let longword = word4.split(" ").reduce((a, b) => a.length >= b.length ? a : b);
+        console.log(longword);
+        document.write(longword, "<br>");
+
+        let sentence = "capitalize the first letter of each word";
+        let capitalized = sentence
+            .split(" ")
+            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+            .join(" ");
+        console.log(capitalized);
+        document.write(capitalized);
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
